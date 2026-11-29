@@ -42,7 +42,7 @@ The goal is to create an authentication UI that looks modern, feels intuitive an
 ## 📂 Project Structure
 
 ```text
-LoginSignUpDesign/
+LoginSignUp/
 ├── lib/
 │   ├── main.dart
 │   ├── screens/
